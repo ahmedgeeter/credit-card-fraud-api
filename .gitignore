@@ -28,8 +28,9 @@ build/
 models/*.pkl
 models/*.joblib
 
-# Dataset — large; download from Kaggle (see README)
+# Dataset — large; download from TensorFlow (see README)
 data/raw/*.csv
+data/raw/*.part
 
 # OS
 .DS_Store
