@@ -1,0 +1,60 @@
+{
+  "selected_model": "XGBoost",
+  "threshold": 0.49275141954421997,
+  "split": {
+    "train": {
+      "rows": 170235,
+      "frauds": 342
+    },
+    "validation": {
+      "rows": 56745,
+      "frauds": 57
+    },
+    "test": {
+      "rows": 56746,
+      "frauds": 74
+    }
+  },
+  "validation": {
+    "Logistic regression": {
+      "pr_auc": 0.7726702702502979,
+      "roc_auc": 0.9709044520700565
+    },
+    "Random forest": {
+      "pr_auc": 0.7661703193570558,
+      "roc_auc": 0.9478162400780388
+    },
+    "XGBoost": {
+      "pr_auc": 0.7844237543058309,
+      "roc_auc": 0.978689446945051
+    }
+  },
+  "test": {
+    "pr_auc": 0.8009501758523737,
+    "roc_auc": 0.9806453828192959,
+    "precision": 0.9137931034482759,
+    "recall": 0.7162162162162162,
+    "true_positives": 53,
+    "false_positives": 5,
+    "false_negatives": 21,
+    "true_negatives": 56667
+  },
+  "test_95_interval": {
+    "pr_auc": [
+      0.7108645322703226,
+      0.879149137704175
+    ],
+    "roc_auc": [
+      0.9665062922535748,
+      0.9918089704434813
+    ],
+    "precision": [
+      0.8403225806451613,
+      0.9672131147540983
+    ],
+    "recall": [
+      0.6081081081081081,
+      0.8108108108108109
+    ]
+  }
+}
